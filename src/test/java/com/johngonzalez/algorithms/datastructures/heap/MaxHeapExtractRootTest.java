@@ -14,7 +14,7 @@ public class MaxHeapExtractRootTest {
 
 	@Before
 	public void setUp() {
-		heap = new MaxHeap<>(5);
+		heap = new MaxHeap<>(capacity);
 	}
 
 	@Test

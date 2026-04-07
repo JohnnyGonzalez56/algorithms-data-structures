@@ -10,7 +10,7 @@ import org.junit.Test;
 
 public class MaxHeapHeapifyTest {
 	private MaxHeap<Integer> heap;
-	private int capacity = 4;
+	private int capacity = 7;
 
 	@Before
 	public void setUp() {
@@ -54,9 +54,8 @@ public class MaxHeapHeapifyTest {
 		ArrayList<Integer> unorderedList = new ArrayList<>(Arrays.asList(1, 5, 3, 6, 4, 2));
 		ArrayList<Integer> expectedList = new ArrayList<>(Arrays.asList(6, 5, 3, 1, 4, 2));
 
-		MaxHeap<Integer> maxHeap = new MaxHeap<>(unorderedList.size());
-		maxHeap.heapify(unorderedList);
-		assertEquals(maxHeap.getHeapList(), expectedList);
+		heap.heapify(unorderedList);
+		assertEquals(expectedList, heap.getHeapList());
 	}
 
 	@Test
@@ -64,9 +63,8 @@ public class MaxHeapHeapifyTest {
 		ArrayList<Integer> list = new ArrayList<>(Arrays.asList(10, 3, 4, 1, 2, 1, 2));
 		ArrayList<Integer> expectedList = new ArrayList<>(Arrays.asList(10, 3, 4, 1, 2, 1, 2));
 
-		MaxHeap<Integer> maxHeap = new MaxHeap<>(list.size());
-		maxHeap.heapify(list);
-		assertEquals(maxHeap.getHeapList(), expectedList);
+		heap.heapify(list);
+		assertEquals(expectedList, heap.getHeapList());
 	}
 
 }
